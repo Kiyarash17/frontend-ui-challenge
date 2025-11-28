@@ -1,0 +1,305 @@
+/* ===================================
+   RANGE SLIDER SECTION
+   =================================== */
+
+.range-slider-section {
+  max-width: 1200px;
+  margin: 0 auto 4rem;
+  background-color: #f2f2f0;              /* کارت بیرونی خاکستری روشن */
+  border-radius: 36px;
+  padding: 1.6rem 1.6rem 2.6rem;
+  border: 1px solid #ebe7dd;
+}
+
+/* هدر عمومی سکشن‌ها (اگر جای دیگه تعریف کردی، تکراری بودنش مشکلی ندارد
+   فقط مقادیر همین‌ها باشد تا استایل یکدست بماند) */
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.6rem;
+  background-color: #ffffff;
+  border-radius: 24px;
+  margin: 0 0.1rem 1.3rem;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.04);
+}
+
+.section-header__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #184329;
+}
+
+.section-header__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: #1d5f39;
+}
+
+.section-header__text {
+  white-space: nowrap;
+}
+
+.section-header__indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: #c5f27b;
+}
+
+/* ===================================
+   RANGE SLIDER CARD
+   =================================== */
+
+.range-slider {
+  margin-top: 0.4rem;
+  background-color: #ffffff;
+  border-radius: 26px;
+  padding: 2.4rem 3.6rem 2.6rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* نمایش مقدار در بالای بار */
+
+.range-slider__display {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-bottom: 2.2rem;
+  position: relative;
+  color: #0f3a24;
+}
+
+.range-slider__value {
+  position: relative;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+/* هاله‌ی محو پشت عدد */
+.range-slider__value::before {
+  content: "";
+  position: absolute;
+  inset: -0.7rem -0.8rem;
+  background: radial-gradient(circle, rgba(204, 237, 154, 0.85), transparent);
+  opacity: 0.75;
+  filter: blur(4px);
+  z-index: -1;
+}
+
+.range-slider__label {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.range-slider__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-right: 0.5rem;
+  font-size: 0.95rem;
+  color: #184329;
+}
+
+.range-slider__status-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background-color: #0f3a24;
+  color: #e6ff96;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+/* ===================================
+   BAR + INPUT
+   =================================== */
+
+.range-slider__control {
+  background-color: #e6ff96;
+  border-radius: 26px;
+  padding: 1.2rem 2.2rem 1.45rem;
+  position: relative;
+}
+
+/* خود رنج */
+
+.range-slider__input {
+  width: 100%;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: #c7ea74;
+  border-radius: 999px;
+  outline: none;
+  margin-bottom: 1rem;
+}
+
+
+
+.range-slider__input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background-color: #0f3a24;
+  border-radius: 50%;
+  border: 3px solid #e6ff96;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s ease;
+}
+
+.range-slider__input::-webkit-slider-thumb:hover {
+  transform: scale(1.05);
+}
+
+
+
+.range-slider__input::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  background-color: #0f3a24;
+  border-radius: 50%;
+  border: 3px solid #e6ff96;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s ease;
+}
+
+.range-slider__input::-moz-range-thumb:hover {
+  transform: scale(1.05);
+}
+
+/* track در فایرفاکس */
+
+.range-slider__input::-moz-range-track {
+  height: 4px;
+  background-color: #c7ea74;
+  border-radius: 999px;
+}
+
+/* ===================================
+   SCALE (اعداد ۱۰۰ تا ۱۰)
+   =================================== */
+
+.range-slider__scale {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #184329;
+  position: relative;
+}
+
+/* خط نازک بالای اعداد */
+
+.range-slider__scale::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1px;
+  background-color: rgba(24, 67, 41, 0.28);
+}
+
+.range-slider__mark {
+  position: relative;
+  padding-top: 0.45rem;
+}
+
+.range-slider__mark::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 5px;
+  background-color: rgba(24, 67, 41, 0.55);
+}
+
+/* ===================================
+   END SECTION (THE END)
+   =================================== */
+
+.end-section {
+  position: relative;
+  padding: 3.6rem 2rem 1.5rem;
+  text-align: center;
+}
+
+.end-section__watermark {
+  font-size: 6rem;
+  font-weight: 900;
+  color: #e0e0e0;
+  letter-spacing: 0.12em;
+  user-select: none;
+}
+
+.end-section__flower {
+  position: absolute;
+  bottom: 5.2rem;
+  left: 69%;
+  transform: translateX(-50%);
+  opacity: 0.25;
+}
+
+/* ===================================
+   RESPONSIVE
+   =================================== */
+
+@media (max-width: 992px) {
+  .range-slider {
+    padding: 2rem 1.8rem 2.3rem;
+  }
+
+  .range-slider__control {
+    padding-inline: 1.4rem;
+  }
+
+  .end-section__watermark {
+    font-size: 4.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .range-slider-section {
+    padding-inline: 1rem;
+  }
+
+  .range-slider {
+    padding: 1.8rem 1.4rem 2.1rem;
+  }
+
+  .range-slider__display {
+    margin-bottom: 1.6rem;
+  }
+
+  .range-slider__value {
+    font-size: 2.1rem;
+  }
+
+  .range-slider__control {
+    padding-inline: 1.1rem;
+  }
+
+  .range-slider__scale {
+    font-size: 0.8rem;
+  }
+
+  .end-section {
+    padding-top: 3rem;
+  }
+
+  .end-section__watermark {
+    font-size: 3.2rem;
+  }
+}

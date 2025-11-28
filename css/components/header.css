@@ -1,0 +1,44 @@
+/* ===================================
+   HEADER (TOP AREA)
+   =================================== */
+
+.header {
+  margin-bottom: 2.5rem;
+  margin-top: 1rem;
+}
+
+.header__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* سمت چپ – منوی تسک‌ها */
+.header__left {
+  display: flex;
+  align-items: center;
+}
+
+/* متن کمکی بالا سمت راست */
+.header__note {
+  font-size: 0.85rem;
+  color: #7c8b6b;
+  text-align: left;
+}
+
+/* ریسپانسیو هدر */
+@media (max-width: 768px) {
+  .header__container {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 1rem;
+    padding-inline: 1rem;
+  }
+
+  .header__note {
+    font-size: 0.8rem;
+  }
+}

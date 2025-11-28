@@ -1,0 +1,101 @@
+/* ===================================
+   HERO (TITLE AREA)
+   =================================== */
+
+.hero {
+  max-width: 1200px;
+  margin: 0 auto 3.5rem;
+  padding: 0;
+}
+
+.hero__inner {
+  text-align: center;
+  padding: 3.5rem 0 2.5rem;
+}
+
+/* عنوان اصلی */
+.hero__title {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #134228;
+  margin-bottom: 1.25rem;
+}
+
+.hero__title-part {
+  white-space: nowrap;
+}
+
+/* کپسول وسط با آیکن کد */
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.2rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #eaff9e 0%, #d7f872 100%);
+  box-shadow: 0 16px 40px rgba(54, 107, 41, 0.2);
+}
+
+.hero__badge-icon {
+  display: block;
+  /* width: 28px;
+  height: 58px; */
+}
+
+/* زیرتیتر */
+.hero__subtitle {
+  font-size: 1.1rem;
+  color: #5b6c4b;
+}
+
+/* فلش خمیده زیر عنوان */
+.hero__arrow {
+  margin-top: 2.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.hero__arrow img {
+  display: block;
+  width: 110px;
+  height: auto;
+  opacity: 0.85;
+}
+
+/* موبایل */
+@media (max-width: 768px) {
+  .hero {
+    padding-inline: 1rem;
+  }
+
+  .hero__inner {
+    padding: 2.5rem 0 1.5rem;
+  }
+
+  .hero__title {
+    font-size: 1.8rem;
+    gap: 0.5rem;
+  }
+
+  .hero__badge {
+    padding: 0.55rem 0.85rem;
+  }
+
+  .hero__badge-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .hero__subtitle {
+    font-size: 0.95rem;
+  }
+
+  .hero__arrow img {
+    width: 80px;
+  }
+}

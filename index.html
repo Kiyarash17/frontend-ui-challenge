@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Components Showcase</title>
+    <link rel="stylesheet" href="css/components/fonts.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/components/header.css" />
+    <link rel="stylesheet" href="css/components/dropdown.css" />
+    <link rel="stylesheet" href="css/components/hero.css" />
+    <link rel="stylesheet" href="css/components/slider.css" />
+    <link rel="stylesheet" href="css/components/tab-menu.css" />
+    <link rel="stylesheet" href="css/components/signup-form.css" />
+    <link rel="stylesheet" href="css/components/range-slider.css" />
+  </head>
+  <body>
+    <!-- Header + Task Menu -->
+    <header class="header">
+      <div class="header__container">
+        <!-- Task menu (left on desktop) -->
+        <div class="header__left">
+          <div class="dropdown-wrapper" id="taskDropdown">
+            <button
+              class="dropdown__toggle"
+              aria-haspopup="true"
+              aria-expanded="false"
+            >
+              <span class="dropdown__toggle-text">منو تسک ها</span>
+              <span class="dropdown__toggle-icon">
+                <!-- آیکن منو -->
+                <span class="dropdown__toggle-icon-line"></span>
+                <span class="dropdown__toggle-icon-line"></span>
+                <span class="dropdown__toggle-icon-line"></span>
+              </span>
+            </button>
+
+            <nav class="dropdown" aria-label="Task menu">
+              <button
+                class="dropdown__item dropdown__item--close"
+                data-action="close"
+              >
+                <span class="dropdown__item-text">منو تسک ها</span>
+                <span class="dropdown__item-close">✕</span>
+              </button>
+
+              <button class="dropdown__item" data-section="slider-section">
+                <span class="dropdown__indicator"></span>
+                <span class="dropdown__item-text">اسلایدر</span>
+              </button>
+
+              <button class="dropdown__item" data-section="tab-menu-section">
+                <span class="dropdown__indicator"></span>
+                <span class="dropdown__item-text">تب منو</span>
+              </button>
+
+              <button class="dropdown__item" data-section="signup-section">
+                <span class="dropdown__indicator"></span>
+                <span class="dropdown__item-text">فرم ثبت نام</span>
+              </button>
+
+              <button
+                class="dropdown__item"
+                data-section="range-slider-section"
+              >
+                <span class="dropdown__indicator"></span>
+                <span class="dropdown__item-text">رنج اسلایدر</span>
+              </button>
+            </nav>
+          </div>
+        </div>
+
+        <!-- Helper text (top-right) -->
+        <p class="header__note">کیارش حدیدیان - Kiyarash Hadidian</p>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <h1 class="hero__title" dir="ltr">
+          
+          <span class="hero__title-part">حرف بزنه</span>
+          <span class="hero__badge">
+            <img
+            src="/assets/code-icon.svg"
+            alt="کد"
+            class="hero__badge-icon"
+            />
+          </span>
+          <span class="hero__title-part">بزار کُدت</span>
+
+        </h1>
+
+        <p class="hero__subtitle">صفحه‌ای ساده اما با جزئیات ریز!</p>
+
+        <!-- فلش خمیده -->
+        <div class="hero__arrow">
+          <img src="/assets/arrow-icon.svg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Slider Component -->
+    <section class="slider-section" id="slider-section">
+      <div class="slider-container">
+        <div class="slider__header">
+          <h2 class="slider__title">Slider</h2>
+          <div class="slider__label">
+            <span class="slider__label-text">اسلایدر</span>
+            <span class="slider__indicator-dot"></span>
+          </div>
+        </div>
+
+        <div class="slider">
+          <div class="slider__track">
+            <!-- Slide 1 -->
+            <article class="slider__card">
+              <img
+                src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&h=600&fit=crop"
+                alt="تصویری از جنس آرامش"
+                class="slider__card-image"
+              />
+              <div class="slider__card-overlay">
+                <div class="slider__card-tag">
+                  <span class="slider__card-tag-icon">⛰</span>
+                </div>
+                <h3 class="slider__card-title">تصویری از جنس آرامش</h3>
+                <p class="slider__card-description">
+                  تصویری زیبا از گل‌های آفتابگردان در دل دشت‌های آرام.
+                </p>
+              </div>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="slider__card">
+              <img
+                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&h=600&fit=crop"
+                alt="تصویری از کوه های دماوند"
+                class="slider__card-image"
+              />
+              <div class="slider__card-overlay">
+                <div class="slider__card-tag">
+                  <span class="slider__card-tag-icon">⛰</span>
+                </div>
+                <h3 class="slider__card-title">تصویری از کوه‌های دماوند</h3>
+                <p class="slider__card-description">
+                  کوهی که به تنهایی جاودانه ایستاده، گویی ستون آسمان باشد.
+                </p>
+              </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="slider__card">
+              <img
+                src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=900&h=600&fit=crop"
+                alt="تصویری از رشته‌کوه‌های زاگرس"
+                class="slider__card-image"
+              />
+              <div class="slider__card-overlay">
+                <div class="slider__card-tag">
+                  <span class="slider__card-tag-icon">⛰</span>
+                </div>
+                <h3 class="slider__card-title">زیبایی طبیعت</h3>
+                <p class="slider__card-description">
+                  مسیری سبز میان رشته‌کوه‌های زاگرس با نوری نرم و آرام.
+                </p>
+              </div>
+            </article>
+
+            <!-- Slide 4 -->
+            <article class="slider__card">
+              <img
+                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=900&h=600&fit=crop"
+                alt="تصویری از طبیعت بکر"
+                class="slider__card-image"
+              />
+              <div class="slider__card-overlay">
+                <div class="slider__card-tag">
+                  <span class="slider__card-tag-icon">⛰</span>
+                </div>
+                <h3 class="slider__card-title">زیبایی طبیعت</h3>
+                <p class="slider__card-description">
+                  طبیعتی بکر با نور ملایم غروب و مهی لطیف روی دشت.
+                </p>
+              </div>
+            </article>
+
+            <!-- Slide 5 -->
+            <article class="slider__card">
+              <img
+                src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=900&h=600&fit=crop"
+                alt="تصویری از غروب آفتاب"
+                class="slider__card-image"
+              />
+              <div class="slider__card-overlay">
+                <div class="slider__card-tag">
+                  <span class="slider__card-tag-icon">⛰</span>
+                </div>
+                <h3 class="slider__card-title">غروب طلایی</h3>
+                <p class="slider__card-description">
+                  غروبی طلایی که روی دشت‌ها می‌نشیند و روز را آرام می‌بندد.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Controls -->
+          <div class="slider__controls">
+            <button
+              class="slider__arrow slider__arrow--prev"
+              aria-label="اسلاید قبلی"
+            >
+              <span class="slider__arrow-icon">&lt;</span>
+            </button>
+
+            <div class="slider__pagination" aria-label="کنترل اسلاید">
+              <button class="slider__dot" data-slide="0"></button>
+              <button class="slider__dot" data-slide="1"></button>
+              <button class="slider__dot" data-slide="2"></button>
+              <button class="slider__dot" data-slide="3"></button>
+              <button class="slider__dot" data-slide="4"></button>
+            </div>
+
+            <button
+              class="slider__arrow slider__arrow--next"
+              aria-label="اسلاید بعدی"
+            >
+              <span class="slider__arrow-icon">&gt;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab Menu Component -->
+    <section class="tab-menu-section" id="tab-menu-section">
+      <div class="tab-menu-container">
+        <!-- Header bar (مثل اسلایدر) -->
+        <div class="tab-menu__header">
+          <h2 class="tab-menu__title">TabMenu</h2>
+          <div class="tab-menu__label">
+            <span class="tab-menu__label-text">تب منو</span>
+            <span class="tab-menu__indicator-dot"></span>
+          </div>
+        </div>
+
+        <!-- White card body -->
+        <div class="tab-menu__body">
+          <!-- Tabs -->
+          <nav class="tab-menu__nav" role="tablist" aria-label="Tab menu">
+            <button
+              class="tab-menu__button tab-menu__button--active"
+              type="button"
+              data-tab="1"
+              role="tab"
+              aria-selected="true"
+            >
+              <span class="tab-menu__button-text">منو شماره یک</span>
+              <span class="tab-menu__button-icon">💡</span>
+            </button>
+
+            <button
+              class="tab-menu__button"
+              type="button"
+              data-tab="2"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="tab-menu__button-text">منو شماره دوم</span>
+              <span class="tab-menu__button-icon">✏️</span>
+            </button>
+
+            <button
+              class="tab-menu__button"
+              type="button"
+              data-tab="3"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="tab-menu__button-text">منو شماره سوم</span>
+              <span class="tab-menu__button-icon">🚩</span>
+            </button>
+
+            <button
+              class="tab-menu__button"
+              type="button"
+              data-tab="4"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="tab-menu__button-text">منو شماره چهارم</span>
+              <span class="tab-menu__button-icon">🖋</span>
+            </button>
+          </nav>
+
+          <!-- Content -->
+          <div class="tab-menu__content">
+            <!-- Panel 1 -->
+            <article
+              class="tab-panel tab-panel--active"
+              data-tab="1"
+              role="tabpanel"
+            >
+              <div class="tab-panel__media">
+                <img
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&h=900&fit=crop"
+                  alt="گوینده رادیو"
+                  class="tab-panel__image"
+                />
+                <button class="tab-panel__play">
+                  <span class="tab-panel__play-icon">▶</span>
+                </button>
+              </div>
+
+              <div class="tab-panel__text">
+                <div class="tab-panel__header">
+                  <h3 class="tab-panel__title">منو شماره یک</h3>
+                  <span class="tab-panel__title-icon">💡</span>
+                </div>
+                <p class="tab-panel__description">
+                  لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و
+                  با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه و
+                  مجله در ستون و سطرآنچنان که لازم است و برای شرایط فعلی
+                  تکنولوژی مورد نیاز می‌باشد.
+                </p>
+                <button class="tab-panel__cta" type="button">
+                  <span class="tab-panel__cta-icon">←</span>
+                  <span class="tab-panel__cta-text">اطلاعات بیشتر</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Panel 2 -->
+            <article class="tab-panel" data-tab="2" role="tabpanel">
+              <div class="tab-panel__media">
+                <img
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&h=900&fit=crop"
+                  alt="کشاورزان در مزرعه"
+                  class="tab-panel__image"
+                />
+                <button class="tab-panel__play">
+                  <span class="tab-panel__play-icon">▶</span>
+                </button>
+              </div>
+
+              <div class="tab-panel__text">
+                <div class="tab-panel__header">
+                  <h3 class="tab-panel__title">منو شماره دوم</h3>
+                  <span class="tab-panel__title-icon">✏️</span>
+                </div>
+                <p class="tab-panel__description">
+                  لورم ایپسوم متن ساختگی یا تولید سادگی نامفهوم از صنعت چاپ، و
+                  با استفاده از طراحان گرافیک است. هدف اصلی ایجاد یک متن نمایشی
+                  برای پر کردن فضاهای خالی در طرح‌ها است.
+                </p>
+                <button class="tab-panel__cta" type="button">
+                  <span class="tab-panel__cta-icon">←</span>
+                  <span class="tab-panel__cta-text">اطلاعات بیشتر</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Panel 3 -->
+            <article class="tab-panel" data-tab="3" role="tabpanel">
+              <div class="tab-panel__media">
+                <img
+                  src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=700&h=900&fit=crop"
+                  alt="پنجره و نور"
+                  class="tab-panel__image"
+                />
+                <button class="tab-panel__play">
+                  <span class="tab-panel__play-icon">▶</span>
+                </button>
+              </div>
+
+              <div class="tab-panel__text">
+                <div class="tab-panel__header">
+                  <h3 class="tab-panel__title">منو شماره سوم</h3>
+                  <span class="tab-panel__title-icon">🚩</span>
+                </div>
+                <p class="tab-panel__description">
+                  لورم ایپسوم متن ساختگی یا تولید سادگی نامفهوم از صنعت چاپ، و
+                  با استفاده از طراحان گرافیک است. هدف اصلی ایجاد یک متن نمایشی
+                  برای پر کردن فضاهای خالی در طرح‌ها است.
+                </p>
+                <button class="tab-panel__cta" type="button">
+                  <span class="tab-panel__cta-icon">←</span>
+                  <span class="tab-panel__cta-text">اطلاعات بیشتر</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Panel 4 -->
+            <article class="tab-panel" data-tab="4" role="tabpanel">
+              <div class="tab-panel__media">
+                <img
+                  src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=700&h=900&fit=crop"
+                  alt="علفزار در باد"
+                  class="tab-panel__image"
+                />
+                <button class="tab-panel__play">
+                  <span class="tab-panel__play-icon">▶</span>
+                </button>
+              </div>
+
+              <div class="tab-panel__text">
+                <div class="tab-panel__header">
+                  <h3 class="tab-panel__title">منو شماره چهارم</h3>
+                  <span class="tab-panel__title-icon">🖋</span>
+                </div>
+                <p class="tab-panel__description">
+                  لورم ایپسوم متن ساختگی یا تولید سادگی نامفهوم از صنعت چاپ، و
+                  با استفاده از طراحان گرافیک است. هدف اصلی ایجاد یک متن نمایشی
+                  برای پر کردن فضاهای خالی در طرح‌ها است.
+                </p>
+                <button class="tab-panel__cta" type="button">
+                  <span class="tab-panel__cta-icon">←</span>
+                  <span class="tab-panel__cta-text">اطلاعات بیشتر</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup Form Component -->
+    <section class="signup-section" id="signup-section">
+      <div class="section-header">
+        <h2 class="section-header__title">Signup Form</h2>
+        <div class="section-header__label">
+          <span class="section-header__indicator"></span>
+          <span class="section-header__text">فرم ثبت نام</span>
+        </div>
+      </div>
+
+      <div class="signup-form">
+        <div class="signup-form__promo">
+          <h2 class="signup-form__promo-text">
+            Let's Make a
+            <span class="signup-form__promo-highlight">Easier</span> World
+            together
+          </h2>
+          <div class="signup-form__promo-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <circle
+                cx="24"
+                cy="24"
+                r="22"
+                stroke="currentColor"
+                stroke-width="3"
+              />
+              <circle cx="16" cy="18" r="3" fill="currentColor" />
+              <circle cx="32" cy="18" r="3" fill="currentColor" />
+              <path
+                d="M14 28C14 28 18 34 24 34C30 34 34 28 34 28"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div class="signup-form__form">
+          <form class="form">
+            <div class="form__group">
+              <label class="form__label" for="username">نام کاربری</label>
+              <input
+                class="form__input"
+                type="text"
+                id="username"
+                placeholder="مثلا : حمیدرضا"
+              />
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="phone">شماره تماس</label>
+              <input
+                class="form__input"
+                type="tel"
+                id="phone"
+                placeholder="مثلا : ۰۹۱۲۱۱۴۴۵۵۸۸"
+              />
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" for="password">رمز عبور</label>
+              <input
+                class="form__input"
+                type="password"
+                id="password"
+                placeholder="رمز عبور مورد نظر خود را وارد کنید ..."
+              />
+              <ul class="form__requirements">
+                <li class="form__requirement">حداقل باید ۸ حرف باشد</li>
+                <li class="form__requirement">باید شامل عدد باشد</li>
+                <li class="form__requirement">شامل حروف خاص مثل : @-$# باشد</li>
+              </ul>
+            </div>
+
+            <div class="form__actions">
+              <button class="form__submit" type="submit">
+                <span class="form__submit-text">ثبت نام</span>
+              </button>
+              <a href="#" class="form__cancel">انصراف</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Range Slider -->
+    <section class="range-slider-section" id="range-slider-section">
+      <div class="section-header">
+        <h2 class="section-header__title">Range Slider</h2>
+        <div class="section-header__label">
+          <span class="section-header__text">رنج اسلایدر</span>
+          <span class="section-header__indicator"></span>
+        </div>
+      </div>
+
+      <div class="range-slider">
+        <div class="range-slider__display">
+          <span class="range-slider__status">
+            <span class="range-slider__status-icon">؟</span>
+            <span>انتخاب شده</span>
+          </span>
+          <span class="range-slider__value" id="rangeValue">۲۰</span>
+          <span class="range-slider__label">عدد</span>
+        </div>
+
+        <div class="range-slider__control">
+          <input
+            type="range"
+            class="range-slider__input"
+            id="rangeInput"
+            min="10"
+            max="100"
+            step="10"
+            value="20"
+          />
+          <div class="range-slider__scale">
+            <span class="range-slider__mark">۱۰۰</span>
+            <span class="range-slider__mark">۹۰</span>
+            <span class="range-slider__mark">۸۰</span>
+            <span class="range-slider__mark">۷۰</span>
+            <span class="range-slider__mark">۶۰</span>
+            <span class="range-slider__mark">۵۰</span>
+            <span class="range-slider__mark">۴۰</span>
+            <span class="range-slider__mark">۳۰</span>
+            <span class="range-slider__mark">۲۰</span>
+            <span class="range-slider__mark">۱۰</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE END - زیر کارت و خارج از سکشن بالا -->
+    <section class="end-section">
+      <div class="end-section__watermark">THE END</div>
+      <svg
+        class="end-section__flower"
+        width="200"
+        height="200"
+        viewBox="0 0 200 200"
+        fill="none"
+      >
+        <circle cx="100" cy="100" r="25" fill="#e0e0e0" />
+        <ellipse cx="100" cy="60" rx="20" ry="35" fill="#e0e0e0" />
+        <ellipse cx="140" cy="100" rx="35" ry="20" fill="#e0e0e0" />
+        <ellipse cx="100" cy="140" rx="20" ry="35" fill="#e0e0e0" />
+        <ellipse cx="60" cy="100" rx="35" ry="20" fill="#e0e0e0" />
+        <ellipse
+          cx="130"
+          cy="70"
+          rx="25"
+          ry="30"
+          fill="#e0e0e0"
+          transform="rotate(45 130 70)"
+        />
+        <ellipse
+          cx="130"
+          cy="130"
+          rx="25"
+          ry="30"
+          fill="#e0e0e0"
+          transform="rotate(-45 130 130)"
+        />
+        <ellipse
+          cx="70"
+          cy="130"
+          rx="25"
+          ry="30"
+          fill="#e0e0e0"
+          transform="rotate(45 70 130)"
+        />
+        <ellipse
+          cx="70"
+          cy="70"
+          rx="25"
+          ry="30"
+          fill="#e0e0e0"
+          transform="rotate(-45 70 70)"
+        />
+      </svg>
+    </section>
+
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+  </body>
+</html>
